@@ -2,7 +2,7 @@ type Primitive = null | undefined | string | number | boolean | bigint | symbol;
 
 type DateMutator = Extract<keyof Date, `set${string}`>;
 
-type ReadonlyDate = Readonly<Omit<Date, DateMutator>>;
+type ReadonlyDate = Readonly<Omit<Date, DateMutator | 'toTemporalInstant'>>;
 
 type ReadonlySetOperand<Value> = {
     readonly size: number;

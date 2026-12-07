@@ -41,6 +41,8 @@ view.set.add({ id: 1 });
 for (const value of view.readonlySet) value.id = 2;
 // @ts-expect-error Date mutation is absent
 view.date.setTime(0);
+// @ts-expect-error Temporal.Instant conversion is unsupported by readonly Date views
+view.date.toTemporalInstant();
 
 const methodResult: string = view.method(1);
 void methodResult;

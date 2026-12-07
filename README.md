@@ -12,7 +12,7 @@ Use it when consumers need current data and should call your methods to change i
 npm install @nipe-solutions/readonly-view
 ```
 
-Requires Node.js 22 or 24, or a current evergreen browser. The package includes TypeScript declarations and ESM/CommonJS entry points.
+Requires Node.js 22–24 or 26, or a current evergreen browser. The package includes TypeScript declarations and ESM/CommonJS entry points.
 
 ```ts
 import { readonlyView } from '@nipe-solutions/readonly-view';

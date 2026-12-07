@@ -4,6 +4,7 @@
 | -------------------- | ------------------------------------------ | --------------------------------------------------------- |
 | Node.js 22           | Supported runtime                          | CI build, runtime, and packed-consumer job                |
 | Node.js 24           | Supported runtime and development baseline | Full CI and release quality gates                         |
+| Node.js 26           | Supported runtime                          | CI build, runtime, and packed-consumer job                |
 | Chromium             | Current Playwright engine                  | Browser semantic and documentation tests                  |
 | Firefox              | Current Playwright engine                  | Browser semantic and documentation tests                  |
 | WebKit               | Current Playwright engine                  | Linux CI browser job                                      |
