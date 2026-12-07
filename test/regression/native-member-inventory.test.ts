@@ -28,9 +28,9 @@ describe('native member inventory', () => {
             'unsupported',
         );
         if (Object.hasOwn(Date.prototype, 'toTemporalInstant')) {
-            expect(() =>
-                Reflect.get(readonlyView(new Date(0)), 'toTemporalInstant'),
-            ).toThrow(new UnsupportedTypeError('Date.toTemporalInstant'));
+            expect(() => {
+                Reflect.get(readonlyView(new Date(0)), 'toTemporalInstant');
+            }).toThrow(new UnsupportedTypeError('Date.toTemporalInstant'));
         }
     });
 
