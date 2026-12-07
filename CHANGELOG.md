@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 2.0.2 - 2026-12-07
+
+### Added
+
+- Added Node.js 26 to the supported package engines and compatibility CI.
+
 ## 2.0.1 - 2026-09-04
 
 ### Fixed
