@@ -106,7 +106,7 @@ const datePolicy: NativeMemberPolicy = {
         'setYear',
     ]),
     special: new Set<PropertyKey>(['toJSON', Symbol.toPrimitive]),
-    unsupported: new Set<PropertyKey>(),
+    unsupported: new Set<PropertyKey>(['toTemporalInstant']),
 };
 
 const nativePolicies: ReadonlyMap<NativeKind, NativeMemberPolicy> = new Map([

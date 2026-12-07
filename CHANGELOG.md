@@ -7,6 +7,7 @@
 ### Added
 
 - Added Node.js 26 to the supported package engines and compatibility CI.
+- Classified the native Date conversion to `Temporal.Instant` as unsupported on readonly views.
 
 ## 2.0.1 - 2026-09-04
 

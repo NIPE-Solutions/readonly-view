@@ -23,6 +23,17 @@ describe('native member inventory', () => {
         },
     );
 
+    it('classifies the Temporal conversion as unsupported on readonly Dates', () => {
+        expect(nativeMemberKind('Date', 'toTemporalInstant')).toBe(
+            'unsupported',
+        );
+        if (Object.hasOwn(Date.prototype, 'toTemporalInstant')) {
+            expect(() =>
+                Reflect.get(readonlyView(new Date(0)), 'toTemporalInstant'),
+            ).toThrow(new UnsupportedTypeError('Date.toTemporalInstant'));
+        }
+    });
+
     it.each([
         ['Map', new Map([['retained', 1]])],
         ['Set', new Set(['retained'])],

@@ -152,7 +152,7 @@ try {
 
 ### Guarantees
 
-The error has `name === 'UnsupportedTypeError'` and a `kind` naming the unsupported value type or native member. Unsupported roots fail during wrapping; unsupported values deeper in an otherwise supported graph fail lazily when accessed. An unclassified Map, Set, or Date prototype member fails before its implementation is invoked with the mutable source.
+The error has `name === 'UnsupportedTypeError'` and a `kind` naming the unsupported value type or native member. Unsupported roots fail during wrapping; unsupported values deeper in an otherwise supported graph fail lazily when accessed. An unclassified Map, Set, or Date prototype member fails before its implementation is invoked with the mutable source. Where the runtime provides `Date.prototype.toTemporalInstant`, accessing this member on a readonly Date throws `UnsupportedTypeError`. The library has no adapter for `Temporal.Instant`.
 
 ### Edge cases
 
